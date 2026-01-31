@@ -1,0 +1,52 @@
+GET http://127.0.0.1:8000/product/list/create/ HTTP/1.1
+
+###
+GET http://127.0.0.1:8000/retrieveupdatedestroy/1/ HTTP/1.1
+
+###
+DELETE http://127.0.0.1:8000/retrieveupdatedestroy/1/ HTTP/1.1
+
+###
+PUT http://127.0.0.1:8000/retrieveupdatedestroy/1/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "Lemon",
+    "description": "Big in size and sour",
+    "price": 50,
+    "stock": 30
+}
+
+###
+POST http://127.0.0.1:8000/product/list/create/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5ODA0MTQwLCJpYXQiOjE3Njk4MDM4NDAsImp0aSI6ImQyYzA4NGUwNDhjOTRlMmY4ZjBkZTliMmRlOWQwOTAzIiwidXNlcl9pZCI6IjEifQ.Qi_SUuXBmT7TH6Gn2oYDx0QSq_rNrBTHDB20pJvUfT0
+
+{
+    "name": "Apple",
+    "description": "Green and sour",
+    "price": 50,
+    "stock": 30
+}
+
+###
+POST http://127.0.0.1:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "rest",
+    "password": "Parent@2025"
+}
+
+###
+GET http://127.0.0.1:8000/useroder/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5ODA0OTY2LCJpYXQiOjE3Njk4MDQ2NjYsImp0aSI6IjRlNDE1ZjFjNGU2MjRmYzRiMTI5Y2U1Y2VhNDA3OTdlIiwidXNlcl9pZCI6IjEifQ.EtZEJKi7Sbzx7EWIS-bPVngOdCjyMLOQx9PPK8YN-T8
+
+
+###
+POST http://127.0.0.1:8000/api/token/refresh/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2OTg5MjI0NywiaWF0IjoxNzY5ODA1ODQ3LCJqdGkiOiIzNDA5MDY0NTI1ZWE0OWJjYTg3NDJjZDllY2FhYTA1NSIsInVzZXJfaWQiOiIxIn0.NiyNxDJB1hJyBqgfQgcUxNpsXQ9IhlMe8DkTD1CnBPA"
+}
